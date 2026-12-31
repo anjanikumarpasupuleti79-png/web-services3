@@ -4,5 +4,4 @@
 
 int main() {
     printf("happy new year!");
-    return 0;
 }
