@@ -4,4 +4,4 @@ app = flask(-name-)
 def home():
 return"welcome to cloud computing"
 if_name = '-main-':
-app.run(host='0.0.0.0',potr = 6000)
+app.run(host='0.0.0.0',port = 6000)
